@@ -11,3 +11,4 @@ Here the planning stages will begin and the wiki will be updated accordingly.
 * Coding review process
 * Milestones
 * Frequently asked questions
+* Wiki rules
